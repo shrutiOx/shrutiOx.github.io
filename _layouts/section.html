@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<section class="section">
+  <p class="eyebrow">{{ page.eyebrow }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ page.lede }}</p>
+  {% assign posts = site.categories[page.category] %}
+  {% if posts and posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span>{{ post.date | date: "%-d %B %Y" }}</span>
+      {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">The first one is on its way.</p>
+  {% endif %}
+</section>

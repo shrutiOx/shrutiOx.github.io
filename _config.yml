@@ -1,0 +1,8 @@
+title: ShrutiSarika
+description: My reading, my thinking, my arguments.
+url: "https://shrutiox.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /:categories/:title/
+exclude:
+  - README.md
